@@ -1,0 +1,112 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f0f0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+}
+#add-btn{
+    color: white;
+    background-color: green;
+    border: 1px solid black;
+    border-radius: 10%;
+    height: 2rem;
+    /* margin-right: 100px; */
+    cursor: pointer;
+}
+#delete-btn{
+    color: white;
+    margin-left: 10px;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 10%;
+    height: 2rem;
+    cursor: pointer;
+}
+.left-section{
+    display: flex;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left:30px;
+    /* flex-direction: column; */
+    /* width: 50%; */
+}
+.left-section i{
+    font-size: 2rem;
+    margin-right: 10px;
+}
+
+.task-add{
+    display: flex;
+    justify-content: center;
+}
+#input-add{
+    height: 2rem;
+    border-radius: 5px;
+    width: 350px;
+    text-align: center;
+}
+.task-list{
+    list-style-type: none;
+    padding: 10px;
+    margin: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+}
+#add-btn:hover{
+    transform: scale(1.1);
+}
+.delete:hover{
+    transform: scale(1.1);
+}
+#delete-btn:hover{
+    transform: scale(1.1);
+}
+.delete{
+   color: white;
+    /* margin-left: 10px; */
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 10%;
+    height: 2rem;
+    cursor: pointer;
+    margin-top: 8px;    
+}
+li{
+    background-color: wheat;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;   
+}
+.completed {
+    text-decoration: line-through;
+    color: #777;
+    opacity: 0.6;
+    color: green;
+    transition: 0.3s;
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
